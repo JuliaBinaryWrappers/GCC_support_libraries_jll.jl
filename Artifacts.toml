@@ -1,478 +1,536 @@
 [[GCC_support_libraries]]
 arch = "aarch64"
-git-tree-sha1 = "ea01f0e43f3041f56860a3b8b9ff8194a655f954"
+git-tree-sha1 = "61f092b8212d8c075f08254d0faa22ce1a86d98a"
+os = "macos"
+os_version = "20.0.0"
+
+    [[GCC_support_libraries.download]]
+    sha256 = "6c6916b5462a69f545f63c73ed09b50a45033cfffa7d80f026d0ff8fc2a8e589"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries.v14.4.2.aarch64-apple-darwin20.tar.gz"
+[[GCC_support_libraries]]
+arch = "aarch64"
+git-tree-sha1 = "9c04abca2d277203c60b997f4e92c89c6f53af34"
 libc = "glibc"
 os = "linux"
 
     [[GCC_support_libraries.download]]
-    sha256 = "a74c5e73bb2d8630f13af41044547b9a456d6b949b264631ed522963aec5ea66"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries.v6.5.1.aarch64-linux-gnu.tar.gz"
+    sha256 = "de09c76dd4d86fc13bd4f2c7af8d67bf93b9dfbf60afeb6d5ccac8d55acc64a0"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries.v14.4.2.aarch64-linux-gnu.tar.gz"
 [[GCC_support_libraries]]
 arch = "aarch64"
-git-tree-sha1 = "0cd51078dedc54018b60b872f4041bab4eecd6bb"
+git-tree-sha1 = "9b4e7788cf59f67476797360f948496af146a287"
 libc = "musl"
 os = "linux"
 
     [[GCC_support_libraries.download]]
-    sha256 = "b7a0de0310c438ecc76c643124e14cc71954f658f2d23ab331b42cf0a01f8328"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries.v6.5.1.aarch64-linux-musl.tar.gz"
+    sha256 = "834e9819f76d6ad7f2c9b050722c9994231dae0cb9b2143a167d8216699b8ca2"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries.v14.4.2.aarch64-linux-musl.tar.gz"
 [[GCC_support_libraries]]
 arch = "aarch64"
-git-tree-sha1 = "ba14ce3db9b0f069924a9ca4f46d4657a5ad5e42"
+git-tree-sha1 = "046c352641cfdd1c6ba256c20ed2da075a888750"
 os = "freebsd"
 os_version = "14.1.0"
 
     [[GCC_support_libraries.download]]
-    sha256 = "580a2ea341c8f518f482021ad18dbf92cb34e366be62e75cf011f0846f86ba3c"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries.v6.5.1.aarch64-unknown-freebsd14.1.tar.gz"
+    sha256 = "160b4d54f6ab08cb5b4b5d2b77f80c1743d21afed33b437fe06d416d45a8ecdf"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries.v14.4.2.aarch64-unknown-freebsd14.1.tar.gz"
 [[GCC_support_libraries]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "d482261f9dc06c65515258c6ccd6a9f595778b64"
+git-tree-sha1 = "ed9edab4862a10a51f173b74bb60a26e12b58666"
 libc = "glibc"
 os = "linux"
 
     [[GCC_support_libraries.download]]
-    sha256 = "9b0ba723a5172cc88410eb2099ec3cbcddc374ffb6499042fb6957d0d64d4355"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries.v6.5.1.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "113d3bf31c1980d2a464f234529799b5c8330a498ec5b3c484bc3d6d71e3c587"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries.v14.4.2.armv6l-linux-gnueabihf.tar.gz"
 [[GCC_support_libraries]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "dc169bd30f174a72a2d1d7a5ffea2a1078d0e9e7"
+git-tree-sha1 = "b4386934ce3b5041c4f6d2da3154ed98245a14ce"
 libc = "musl"
 os = "linux"
 
     [[GCC_support_libraries.download]]
-    sha256 = "703e857da321004e26c74b0c642815f1bfd6300827941d6edafba6c22efcd76a"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries.v6.5.1.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "92108a459d93d441cd9d72a49f5c48de3ac84063dabb121c65aede50b1147303"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries.v14.4.2.armv6l-linux-musleabihf.tar.gz"
 [[GCC_support_libraries]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "cb33855efef8305a5bc25ead67428ae21896cbe2"
+git-tree-sha1 = "73d20077443452609368267eddc96edd25c00b88"
 libc = "glibc"
 os = "linux"
 
     [[GCC_support_libraries.download]]
-    sha256 = "c410ee50fcaed01122c7a50bd81f5631cda93509f087eb03f6e590d782430167"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries.v6.5.1.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "363999c6499ea13516f445b32f51eadf314c7c715120fd2ac305a5475a3074ce"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries.v14.4.2.armv7l-linux-gnueabihf.tar.gz"
 [[GCC_support_libraries]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "f2445791893da9bf2ee934f8cfab308111a52e23"
+git-tree-sha1 = "186bc11bbcd3d3614e6928228edb2d7efc5d23ed"
 libc = "musl"
 os = "linux"
 
     [[GCC_support_libraries.download]]
-    sha256 = "698a86045ee34a1d7f513c315698ff24a259466398f6d663bc11f4440bfcfd9d"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries.v6.5.1.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "164ca3882920680a295d1762c09cebea83455a3b6d015c19509bd725d239c354"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries.v14.4.2.armv7l-linux-musleabihf.tar.gz"
 [[GCC_support_libraries]]
 arch = "i686"
-git-tree-sha1 = "6cd2d5b257d753d012b8d8a1806fcc80f3b97277"
+git-tree-sha1 = "6de6822d7c7702e9a1d5ede3f7c1d3865bfdffbe"
 libc = "glibc"
 os = "linux"
 
     [[GCC_support_libraries.download]]
-    sha256 = "0a7ecc9ceb9bfd4615de4e078c971d2158ff62595e766d505e07a170afd38dcd"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries.v6.5.1.i686-linux-gnu.tar.gz"
+    sha256 = "d264b2ac3eda227aa4d32f350e3b77f5d0281db86121f7029d952bfd4d6f6d4a"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries.v14.4.2.i686-linux-gnu.tar.gz"
 [[GCC_support_libraries]]
 arch = "i686"
-git-tree-sha1 = "a903762ba099c7b9493814dfa520830ca95560dd"
+git-tree-sha1 = "f4db8849be8af554fabc78e111d8db522cac7b8c"
 libc = "musl"
 os = "linux"
 
     [[GCC_support_libraries.download]]
-    sha256 = "f36030aa9063499df60b7debf42e5f95b4ebbd3fc0680ff9deee3344e5d1f51a"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries.v6.5.1.i686-linux-musl.tar.gz"
+    sha256 = "208f4c9b0d9ebacc08fd599f24bc43e9d5675175b9955e0b997fb840f7b813fe"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries.v14.4.2.i686-linux-musl.tar.gz"
 [[GCC_support_libraries]]
 arch = "i686"
-git-tree-sha1 = "d08b111ed3998d280ed1f7b520699f178f82fc1b"
+git-tree-sha1 = "c5ce9b817eaef49cc1310e0c90f884423c826308"
 libc = "msvcrt"
 os = "windows"
 
     [[GCC_support_libraries.download]]
-    sha256 = "d9964e3eb410c7898d2ee207a60722242fbb718ad76882ba9e65a498908eab88"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries.v6.5.1.i686-w64-mingw32.tar.gz"
+    sha256 = "d2c03afaee13ee5ce9cd7f98adbe7e35ed2528701e2656ed9f4bafc71173c9b7"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries.v14.4.2.i686-w64-mingw32.tar.gz"
 [[GCC_support_libraries]]
 arch = "powerpc64le"
-git-tree-sha1 = "7e720a2ebc26ee545a306743fab10bcf6ca59e62"
+git-tree-sha1 = "c4b6adc414b37a57d4866229a9f89756d7c6a495"
 libc = "glibc"
 os = "linux"
 
     [[GCC_support_libraries.download]]
-    sha256 = "37b2fc9bb7af9a063b84098d3560cf028b0e569d7fb901798155b52215c5ed4a"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries.v6.5.1.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "619775a5aae1bdf9d174a36e34b54a175a16fb4ffb8c75ebf59309a68969c77b"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries.v14.4.2.powerpc64le-linux-gnu.tar.gz"
+[[GCC_support_libraries]]
+arch = "riscv64"
+git-tree-sha1 = "f692e7e0d61ffb989994217b2ffc32b0ddfccab8"
+libc = "glibc"
+os = "linux"
+
+    [[GCC_support_libraries.download]]
+    sha256 = "2ccad8401534da23603900e080430200d57c1cde482473ba9dc6259cd1db385b"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries.v14.4.2.riscv64-linux-gnu.tar.gz"
 [[GCC_support_libraries]]
 arch = "x86_64"
-git-tree-sha1 = "446fef9897f868511110586a163306200a1b078e"
+git-tree-sha1 = "933cc2cfcf1e27840bf66c8d5d21678cb0b2e7b4"
 os = "macos"
 os_version = "14.0.0"
 
     [[GCC_support_libraries.download]]
-    sha256 = "9c7faa542a2aeb421d18b23c725132bab2a31d4a19a9c78a0b9ebc0cd28d6589"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries.v6.5.1.x86_64-apple-darwin14.tar.gz"
+    sha256 = "475484833d1dd74260786cb7f5f5ebaf8642d932023d170306c2012b0c1796ee"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries.v14.4.2.x86_64-apple-darwin14.tar.gz"
 [[GCC_support_libraries]]
 arch = "x86_64"
-git-tree-sha1 = "3bc23e38d2df52d486491f2dc4b5d7538d8bbc54"
+git-tree-sha1 = "9dca7ee80305573f468c716185a84be985ca3023"
 libc = "glibc"
 os = "linux"
 
     [[GCC_support_libraries.download]]
-    sha256 = "aa210ec2a66144ad152993760f39820aec588216fe338ef2aa2b1e4856feb106"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries.v6.5.1.x86_64-linux-gnu.tar.gz"
+    sha256 = "02dbfb908cbfba21048ac80225c2751d3831315609e286a41c06b423bdbc62da"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries.v14.4.2.x86_64-linux-gnu.tar.gz"
 [[GCC_support_libraries]]
 arch = "x86_64"
-git-tree-sha1 = "af5976a9ff8bc52a8181c11b82cc7bb454b50ff6"
+git-tree-sha1 = "906f69d38a51ce51dba075154f3b3368b198d112"
 libc = "musl"
 os = "linux"
 
     [[GCC_support_libraries.download]]
-    sha256 = "0bf866a185fe263fdb3f27576b059f357b9b76f35a071f0e7ea8dbb0f56bcf62"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries.v6.5.1.x86_64-linux-musl.tar.gz"
+    sha256 = "208bd95ce1aa6058448fbdc055d5b25bc574a1de88121711fc6a549bd7ac28fe"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries.v14.4.2.x86_64-linux-musl.tar.gz"
 [[GCC_support_libraries]]
 arch = "x86_64"
-git-tree-sha1 = "ffff8347219a87685ac86f272ca47975e1c34aae"
+git-tree-sha1 = "bda23c9e4c64488bb7ae59f1143a32d6c8a338f7"
 os = "freebsd"
 os_version = "14.1.0"
 
     [[GCC_support_libraries.download]]
-    sha256 = "b7f1aa224ab4b4a7d1a74f90e9f8fca5c4e8c130ea18893396ab7d5d1ebca077"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries.v6.5.1.x86_64-unknown-freebsd14.1.tar.gz"
+    sha256 = "cc22324665beb24b83d9cdfbbe72c2ed3f21c22363b4c921c42fec3982383a79"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries.v14.4.2.x86_64-unknown-freebsd14.1.tar.gz"
 [[GCC_support_libraries]]
 arch = "x86_64"
-git-tree-sha1 = "4f03e51ca7b5424b69003bf8571d58c2eb6fff3d"
+git-tree-sha1 = "c8dcaefd13268e7342badc4df87600d8eaf0f6ed"
 libc = "msvcrt"
 os = "windows"
 
     [[GCC_support_libraries.download]]
-    sha256 = "541afb347cb15e51e85ab5d45631a1f4d3af06ab322a73af64d50e4665c42d47"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries.v6.5.1.x86_64-w64-mingw32.tar.gz"
+    sha256 = "b70ece505fda447d1de318c0c2293abda1c9ba8f4f1fff39484e78de8f88327b"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries.v14.4.2.x86_64-w64-mingw32.tar.gz"
 
 [[GCC_support_libraries-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "07e680680e23ab37b95d9a250b235cbe0338291e"
+git-tree-sha1 = "6840804a1911127b01e3601a015cb135d8e9a3bc"
+lazy = true
+os = "macos"
+os_version = "20.0.0"
+
+    [[GCC_support_libraries-build_log.download]]
+    sha256 = "7acc201cf6a7e6a8ae4ad402fbba2488a857afe30246a9bee77f8b083cdfa9e3"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-build_log.v14.4.2.aarch64-apple-darwin20.tar.gz"
+[[GCC_support_libraries-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "3e1c7f270758d8282dcbfbcd167cc7135e5c6174"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[GCC_support_libraries-build_log.download]]
-    sha256 = "c2bcba836140ac5b0fdaa6c9f0ebea77a2d8fd8a1e59a6705ec22876bdcb1a2a"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-build_log.v6.5.1.aarch64-linux-gnu.tar.gz"
+    sha256 = "4b0fc3c1dd9522b55684b55c44ada79e4e319d7d871fddb71b781f12109cbf5b"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-build_log.v14.4.2.aarch64-linux-gnu.tar.gz"
 [[GCC_support_libraries-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "7945e4dbdfe6f458e392bf35521320e3447fd7f9"
+git-tree-sha1 = "d014c94bc37e191130d54fd6ff4889368f70208d"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[GCC_support_libraries-build_log.download]]
-    sha256 = "a903a6f06d2dd55b625bded146669afa2c18e81e6e45729a65b007053d1b1f45"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-build_log.v6.5.1.aarch64-linux-musl.tar.gz"
+    sha256 = "b6f2e22e85896eaff86c1cad47bac60bd0ecbb4a859c450afbde32b922fea520"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-build_log.v14.4.2.aarch64-linux-musl.tar.gz"
 [[GCC_support_libraries-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "cff4bfa48127e9309e0c8d2cc801c375f43f75d9"
+git-tree-sha1 = "b5d4e86e79beb2a0f9aa6d242f93f2afd700f374"
 lazy = true
 os = "freebsd"
 os_version = "14.1.0"
 
     [[GCC_support_libraries-build_log.download]]
-    sha256 = "0a04c9cd0ca189eeb7184ebebabf950c53699a8fe5160bef589a6e69fa134fe1"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-build_log.v6.5.1.aarch64-unknown-freebsd14.1.tar.gz"
+    sha256 = "27535227cb00ce00eb722e9cb92ee28d44eec1d71e68b3bf21007107e7714336"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-build_log.v14.4.2.aarch64-unknown-freebsd14.1.tar.gz"
 [[GCC_support_libraries-build_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "35a4c43824ccf3de529aef0ed66ddef150b5b617"
+git-tree-sha1 = "9909bc33ca0b8c13a0a15e8c534c28cfd3a1c1ec"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[GCC_support_libraries-build_log.download]]
-    sha256 = "1647aa3a2f2c4618e4e055971b6936d17fd4d69c28738cf4d85474c65468dd8f"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-build_log.v6.5.1.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "c28843fd66bf803f3408095759a0e5a3eb649d948223a12ed55ef2f00cbb1e3d"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-build_log.v14.4.2.armv6l-linux-gnueabihf.tar.gz"
 [[GCC_support_libraries-build_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "acc108af2d18b7e6477afbbbed040e160d29e34c"
+git-tree-sha1 = "9a08ad0a5a348cd6fd0c89a03020e215dceb0729"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[GCC_support_libraries-build_log.download]]
-    sha256 = "02c9dd1632b339658299ef35bba991639091cbf84cebaf997c245c97e00fdd07"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-build_log.v6.5.1.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "23888272ce7885ee09ddc22e32e4895fe028ceb44d605e58d12d99b0fef78715"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-build_log.v14.4.2.armv6l-linux-musleabihf.tar.gz"
 [[GCC_support_libraries-build_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "6ec41959515413eda357aef1ac02b57664648a6c"
+git-tree-sha1 = "3aadfa3dfc8ff3b8867559df79314de6c16a4571"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[GCC_support_libraries-build_log.download]]
-    sha256 = "e4df9f790d0b4d7b2ef3f60b942160ba56bf9ab3656f992165d5843b481c73cc"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-build_log.v6.5.1.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "4f14cac96666626b0179e16669a65c62cd0edc4db8238a36ad440ff6352593bf"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-build_log.v14.4.2.armv7l-linux-gnueabihf.tar.gz"
 [[GCC_support_libraries-build_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "ac8edc1f632399788e3860c8cba39d61e029020c"
+git-tree-sha1 = "ef2ddecbae50b6aaf43009f90a3f765762d51214"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[GCC_support_libraries-build_log.download]]
-    sha256 = "cd7d59ff36a565000a83b4e934f7b2db2293fd038821a20a959b2e35771bf7b2"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-build_log.v6.5.1.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "c6ffa5820b98752ab0d10a11435bbae622572bc2e70834d24efdf4148310cdcf"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-build_log.v14.4.2.armv7l-linux-musleabihf.tar.gz"
 [[GCC_support_libraries-build_log]]
 arch = "i686"
-git-tree-sha1 = "25192d13098e60f43722e597a5d0a4bf4599f8e6"
+git-tree-sha1 = "2dfab18de14750a515047e281aa003f674b758d5"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[GCC_support_libraries-build_log.download]]
-    sha256 = "eed4ee6d4ef23ccb58ffd6d4196f0e774fa8ba41ae6a5fd3568d13e9155a3119"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-build_log.v6.5.1.i686-linux-gnu.tar.gz"
+    sha256 = "d307589e828393b0d89a90e066cb08094a058458ff245c5b51b62752f000a2db"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-build_log.v14.4.2.i686-linux-gnu.tar.gz"
 [[GCC_support_libraries-build_log]]
 arch = "i686"
-git-tree-sha1 = "75bf618247afe69e125298d805137b3967ebc7bf"
+git-tree-sha1 = "2a6eac11e23560e56b98e8c9f3509c7e08bf9aca"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[GCC_support_libraries-build_log.download]]
-    sha256 = "61c9f754b388993b3ab2331b32c152304b2294389233611717fb5902da3cbc44"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-build_log.v6.5.1.i686-linux-musl.tar.gz"
+    sha256 = "c2dc355034b36b9172cdd94c0b61b1628df1e8969f3e0e9a81cd3e8c63a013c1"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-build_log.v14.4.2.i686-linux-musl.tar.gz"
 [[GCC_support_libraries-build_log]]
 arch = "i686"
-git-tree-sha1 = "608455bb144769ba8ad004185fdc495a2fd22b31"
+git-tree-sha1 = "9311be7a9d50a2b95178fb7a6fcdf5756909bc97"
 lazy = true
 libc = "msvcrt"
 os = "windows"
 
     [[GCC_support_libraries-build_log.download]]
-    sha256 = "b1818d1b44e4dbb00cab1ce13d56ad3c69c4988336e838dda7ad4eda713240bb"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-build_log.v6.5.1.i686-w64-mingw32.tar.gz"
+    sha256 = "b08291f412c16ef2d83e97cee628d7c1cc5a714bfffd3a5b21d75b4c0405c91d"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-build_log.v14.4.2.i686-w64-mingw32.tar.gz"
 [[GCC_support_libraries-build_log]]
 arch = "powerpc64le"
-git-tree-sha1 = "76cef50656dc6fa40d36fdb886c05e6a8f353025"
+git-tree-sha1 = "20475152df4efc90026f64e22f64b4531cd2a914"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[GCC_support_libraries-build_log.download]]
-    sha256 = "5a0566c97d544da0364ffb58f62cdbdfd33f38e15ee66b3ddc9175d1bfb05390"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-build_log.v6.5.1.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "75d328566c9cd5a889976d754bf10f2e7aa90bf1953c5614bcc75150450f0f2e"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-build_log.v14.4.2.powerpc64le-linux-gnu.tar.gz"
+[[GCC_support_libraries-build_log]]
+arch = "riscv64"
+git-tree-sha1 = "decfb143c7c91e05cd3818ab85848b6b582405ba"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[GCC_support_libraries-build_log.download]]
+    sha256 = "15763b4f743e6a4c17dc753fca0e92b6508c4bba156a0cfa6417c3e59af716a3"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-build_log.v14.4.2.riscv64-linux-gnu.tar.gz"
 [[GCC_support_libraries-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "59f4a99b7c00b9d1e743fa5cf18cdf9ed009950a"
+git-tree-sha1 = "c627e56b1cac67383ff05cd576afb29f8d08ef14"
 lazy = true
 os = "macos"
 os_version = "14.0.0"
 
     [[GCC_support_libraries-build_log.download]]
-    sha256 = "5c4a2d6330737df2e23b212afbe792759ee4331f03dc956c719d3c4756b315cf"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-build_log.v6.5.1.x86_64-apple-darwin14.tar.gz"
+    sha256 = "d96e9c80b924aed943302e71825550fa87144f1978fbbb1dc600d6326128675e"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-build_log.v14.4.2.x86_64-apple-darwin14.tar.gz"
 [[GCC_support_libraries-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "f8d2179f9e9bfe0d05fa0b53c4a32e361f91ee79"
+git-tree-sha1 = "cb42b9cbba39f4f6b8be2cc92913c154ce51340d"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[GCC_support_libraries-build_log.download]]
-    sha256 = "65d911d0643316e5c7619953ce09d639af09b0f66a540f9a132ff3d124431f0a"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-build_log.v6.5.1.x86_64-linux-gnu.tar.gz"
+    sha256 = "7ba346ab9a1dd5d7bcb9a5197ef6f53920809808cd83424850443256d4c0bb2f"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-build_log.v14.4.2.x86_64-linux-gnu.tar.gz"
 [[GCC_support_libraries-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "36399d16c5c6b93129c507abc6a39483f7003b5d"
+git-tree-sha1 = "5de525587f9e38d271818eb067929d28ec65e932"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[GCC_support_libraries-build_log.download]]
-    sha256 = "9d86f6584aefa6048eb5f422476cbe913c96455d34d3a710ff877950412e2e26"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-build_log.v6.5.1.x86_64-linux-musl.tar.gz"
+    sha256 = "9c7a5c55ec72aac4244fa7bdb75b053eb6edaf2970877c63c2d9319fc7bca9b9"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-build_log.v14.4.2.x86_64-linux-musl.tar.gz"
 [[GCC_support_libraries-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "a12f75ddbc6fabe2033c7ff2b256d8e35f843f25"
+git-tree-sha1 = "2808a97a8e739ee1300a3de0b0016f8169fb39e7"
 lazy = true
 os = "freebsd"
 os_version = "14.1.0"
 
     [[GCC_support_libraries-build_log.download]]
-    sha256 = "42707284489810ecda25cb480d7311f440d060ea0c2eba7043e233edb8d4b3ba"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-build_log.v6.5.1.x86_64-unknown-freebsd14.1.tar.gz"
+    sha256 = "4c440113966bba8feb63918e3ef88c5abdbb5aff91d5e416e82d0e348dd46d6a"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-build_log.v14.4.2.x86_64-unknown-freebsd14.1.tar.gz"
 [[GCC_support_libraries-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "31f0a5cecb504df4d65d1363228977f3e854aaed"
+git-tree-sha1 = "70afb1eca5d93c828b1667e72dcb1602d2b3f86b"
 lazy = true
 libc = "msvcrt"
 os = "windows"
 
     [[GCC_support_libraries-build_log.download]]
-    sha256 = "e6168c0f0157cf8466bda50188a16c0cb0140fe9628a54e3f7251da761fe49d9"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-build_log.v6.5.1.x86_64-w64-mingw32.tar.gz"
+    sha256 = "fb4431f99c1d8221ca3d2f89a0ed22752fddc2020fe7ac8fc62c6dc73dfdfe13"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-build_log.v14.4.2.x86_64-w64-mingw32.tar.gz"
 
 [[GCC_support_libraries-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "c92af801b11fe5cdc782a6941fb26446e7300aef"
+git-tree-sha1 = "8657ed9e49b3d5f3df7409f45f7246aa27943d0d"
+lazy = true
+os = "macos"
+os_version = "20.0.0"
+
+    [[GCC_support_libraries-extract_log.download]]
+    sha256 = "be30db94929b6ac1661eb6f811214777d2cf574e8adab39923b586c4d0f2d5b6"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-extract_log.v14.4.2.aarch64-apple-darwin20.tar.gz"
+[[GCC_support_libraries-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "dad499be120f2a19faafceb38c3b622a48e67fd0"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[GCC_support_libraries-extract_log.download]]
-    sha256 = "6f1a748bd5f0c85cdff66aae81a81427158dbf574ad77b2db65b464920d2428c"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-extract_log.v6.5.1.aarch64-linux-gnu.tar.gz"
+    sha256 = "2f4081054914e827a25da1009dc376c6628368762a658fa13aaea6e34a083fa9"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-extract_log.v14.4.2.aarch64-linux-gnu.tar.gz"
 [[GCC_support_libraries-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "33b8d1d5471154ec091a4386faa3cd8ff609123d"
+git-tree-sha1 = "9c2648c636140b7c75aca0a3b2e2483399904b0c"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[GCC_support_libraries-extract_log.download]]
-    sha256 = "bdff0a0cd0ded25954d22c506a1f1b6db3030a1e25235eec2012903312d6d583"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-extract_log.v6.5.1.aarch64-linux-musl.tar.gz"
+    sha256 = "ddd3908255415eb2ce7b893891f4d42859f766780f8ffd73d0f753e5af9d848d"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-extract_log.v14.4.2.aarch64-linux-musl.tar.gz"
 [[GCC_support_libraries-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "4abcc32322f525deafe614ba9931d68250c23ad9"
+git-tree-sha1 = "c1f0fd0475cdf4f6413ab45f9648991b32b3c71f"
 lazy = true
 os = "freebsd"
 os_version = "14.1.0"
 
     [[GCC_support_libraries-extract_log.download]]
-    sha256 = "204a596112d0ed7e2ab4fed6f7eb12dc38cde52421bb7f2d13b69a3fbd86128a"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-extract_log.v6.5.1.aarch64-unknown-freebsd14.1.tar.gz"
+    sha256 = "afd622d34c15c9ed9ed46825567b70f6f3222cab85bd3de41aaab8326b8f6012"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-extract_log.v14.4.2.aarch64-unknown-freebsd14.1.tar.gz"
 [[GCC_support_libraries-extract_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "602fc356beeabca3d3c3b098c3ddf7d4a5b6fedc"
+git-tree-sha1 = "459188c6ec1c8bf0bda0890b50552c973e229c14"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[GCC_support_libraries-extract_log.download]]
-    sha256 = "9fbf7e11a26394e4be385a484921b209d15fac477fec90237ebd071996ea4b64"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-extract_log.v6.5.1.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "29ed0a06296ad5d6c15b343cae1d8bcded869063d505ae9ad02fd6e1394864ae"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-extract_log.v14.4.2.armv6l-linux-gnueabihf.tar.gz"
 [[GCC_support_libraries-extract_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "f050d16645d9c1aa3cae993679f9e7352b76d579"
+git-tree-sha1 = "7bdd3215dff98b10c0a872a9f146215eaa64d9db"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[GCC_support_libraries-extract_log.download]]
-    sha256 = "4b57262f723d3cdcdfbbffa56bc5e951344dd54ae83436ff44188cffb58d5c2b"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-extract_log.v6.5.1.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "3ce2009d108cf6350615f7fb589536ec5682a1f536ec42b63282f54b6be0b784"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-extract_log.v14.4.2.armv6l-linux-musleabihf.tar.gz"
 [[GCC_support_libraries-extract_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "863bda096ee98c6fd107fed9fcaccc4c39964975"
+git-tree-sha1 = "bbe029f5b523dfe2be2f90d9c037651c220382d1"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[GCC_support_libraries-extract_log.download]]
-    sha256 = "958c09bd53ba2af9e7e59a3f7b4605e63f00fb42e02a272274e008cb71912dc6"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-extract_log.v6.5.1.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "39cdfa6ff338b11ccb892cef55d53635fe502cf20f537955a23fe2519d262ded"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-extract_log.v14.4.2.armv7l-linux-gnueabihf.tar.gz"
 [[GCC_support_libraries-extract_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "164ab92766487deddc3a9a58e7ddd94044b8770d"
+git-tree-sha1 = "9dd64ce42050beae87c81ad48b6211871e4583b3"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[GCC_support_libraries-extract_log.download]]
-    sha256 = "3a4c672a876360b2fc1e2abb6861d16deecbfd341871e58ca737c8b8570e5f9c"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-extract_log.v6.5.1.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "ed1f5687e8ebb0308e95a90c4da48aa0447263d757ddec187208e9aef1191ed9"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-extract_log.v14.4.2.armv7l-linux-musleabihf.tar.gz"
 [[GCC_support_libraries-extract_log]]
 arch = "i686"
-git-tree-sha1 = "eb5e2af8c934a43342b9ba532f34969a09552d80"
+git-tree-sha1 = "0e46a1efe55ad8068c013d2c0d997674d7b9f47e"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[GCC_support_libraries-extract_log.download]]
-    sha256 = "665067b5930181bd2c4ea1634989e03d017d12ce4bc2b02f5e3e97db669a0e4a"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-extract_log.v6.5.1.i686-linux-gnu.tar.gz"
+    sha256 = "3855a1a744b2a5aa89c9893490d93b3c3c0228c0d629b683768e18512f5a5cb2"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-extract_log.v14.4.2.i686-linux-gnu.tar.gz"
 [[GCC_support_libraries-extract_log]]
 arch = "i686"
-git-tree-sha1 = "f2577fb112106ab75486ba00092b1dc7dbfca3d0"
+git-tree-sha1 = "5346d820f0bda4e24f310dcae0837e697bfe0a37"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[GCC_support_libraries-extract_log.download]]
-    sha256 = "35af9192873d5a99f4030487cc51ce65d7ec72a67a88a041d01edddb7533b96c"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-extract_log.v6.5.1.i686-linux-musl.tar.gz"
+    sha256 = "b4dc1abbf2a557988e150d0e60db182968bb1998c8cff4cb5559015aeae868cb"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-extract_log.v14.4.2.i686-linux-musl.tar.gz"
 [[GCC_support_libraries-extract_log]]
 arch = "i686"
-git-tree-sha1 = "b542e50af6624ccb750d8c5cd7fb8bcc27ef89ee"
+git-tree-sha1 = "8ca83e5de1b452817b72f0c8849f7803e96ca597"
 lazy = true
 libc = "msvcrt"
 os = "windows"
 
     [[GCC_support_libraries-extract_log.download]]
-    sha256 = "ef227e0acf0e9c57de8673732b63e0e62354c00526c842232bac256a3d4557fa"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-extract_log.v6.5.1.i686-w64-mingw32.tar.gz"
+    sha256 = "4e5b81f53e4c3439842d86e3d3b183863c8c7045888d2655a0b3742b1fdfdc9c"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-extract_log.v14.4.2.i686-w64-mingw32.tar.gz"
 [[GCC_support_libraries-extract_log]]
 arch = "powerpc64le"
-git-tree-sha1 = "92b9f9a7b7550a5c945c6da21768ae5865b98a35"
+git-tree-sha1 = "ee8e130af21c77a09c5cdf1eb0467209652f0ff9"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[GCC_support_libraries-extract_log.download]]
-    sha256 = "5cc5dbd90090e6dec20676650516a3ed7ac25ec5780333e9fb9e64beda3403e1"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-extract_log.v6.5.1.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "18c8ab922f33505bd296d71e66b8ac5a8f9bd4e60593e6707d385d17ab2cf768"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-extract_log.v14.4.2.powerpc64le-linux-gnu.tar.gz"
+[[GCC_support_libraries-extract_log]]
+arch = "riscv64"
+git-tree-sha1 = "801281dd44b52ffa503b32425ab3fdd98bec53b3"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[GCC_support_libraries-extract_log.download]]
+    sha256 = "53e564c0334185085da39690ed21604f22e04b1d281ccb6e18d9843070d35e4f"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-extract_log.v14.4.2.riscv64-linux-gnu.tar.gz"
 [[GCC_support_libraries-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "0427674421eff00204f5359b19b72816e41ff43e"
+git-tree-sha1 = "c3a34ca86aece6f9d7de18949a2c1e529377da4c"
 lazy = true
 os = "macos"
 os_version = "14.0.0"
 
     [[GCC_support_libraries-extract_log.download]]
-    sha256 = "f8069c295752fbce57a448b4ea7c10266feb76aa5a716cef0c22aff7f5514da0"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-extract_log.v6.5.1.x86_64-apple-darwin14.tar.gz"
+    sha256 = "8ddc193a8be32f37e8f9282da9a635f9ae7cc0261ef6836b5a84e2b286b4e507"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-extract_log.v14.4.2.x86_64-apple-darwin14.tar.gz"
 [[GCC_support_libraries-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "c0b3fa182f69f8942a6228b8b3e33e364dedc451"
+git-tree-sha1 = "b5891577e0b9ecdecd318a0d87c405abce97dcb8"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[GCC_support_libraries-extract_log.download]]
-    sha256 = "e07e94930ce83bfa32d13eb00da0071d1ddd4e90179fff86714016d5dcd8844b"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-extract_log.v6.5.1.x86_64-linux-gnu.tar.gz"
+    sha256 = "209db524892a7cd4db37cbe87527801239e9b8988c913227404f6b5bf4afe1ab"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-extract_log.v14.4.2.x86_64-linux-gnu.tar.gz"
 [[GCC_support_libraries-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "91df0e5778a69ba59af9292969b03f83dec8e180"
+git-tree-sha1 = "7b60fe3c539a4a5bd70af17930f9fe99b6e9f110"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[GCC_support_libraries-extract_log.download]]
-    sha256 = "8c10166e64dc0484ca161853e31cd8cf1402bf939cb9fb3c1801b9774368a39b"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-extract_log.v6.5.1.x86_64-linux-musl.tar.gz"
+    sha256 = "14cb8b7b2ab08636b040db6ad51d9698fe723a199306a1777277ce0f0291ba08"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-extract_log.v14.4.2.x86_64-linux-musl.tar.gz"
 [[GCC_support_libraries-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "a6530c217fe37d80556f6625e42393c878fb68b7"
+git-tree-sha1 = "f9c18b530f4412102c1e34b8fc2e786ef99e19bc"
 lazy = true
 os = "freebsd"
 os_version = "14.1.0"
 
     [[GCC_support_libraries-extract_log.download]]
-    sha256 = "236e60a1ac9b3b558a4cd1da1bafeec7ead139d30b2b465c4d3145dadf9d3c55"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-extract_log.v6.5.1.x86_64-unknown-freebsd14.1.tar.gz"
+    sha256 = "83884fb24c9607ee25817108db560127277f5dc9211126c2452ffbbe32598168"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-extract_log.v14.4.2.x86_64-unknown-freebsd14.1.tar.gz"
 [[GCC_support_libraries-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "2f157b9c2790de0bad69f6de84de17009229f74c"
+git-tree-sha1 = "e34881788d49d99dbe073395d64b3aedc98c3558"
 lazy = true
 libc = "msvcrt"
 os = "windows"
 
     [[GCC_support_libraries-extract_log.download]]
-    sha256 = "8a008fcfbadcab8f0dffcbfc68d23238f34ab06382b783723d4b40d65028c033"
-    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v6.5.1/GCC_support_libraries-extract_log.v6.5.1.x86_64-w64-mingw32.tar.gz"
+    sha256 = "ac72c3747c952f61d990c967dd684ae1365b1604f78cfbc51749fe9c0c182f2e"
+    url = "https://github.com/JuliaBinaryWrappers/GCC_support_libraries_jll.jl/releases/download/GCC_support_libraries-v14.4.2/GCC_support_libraries-extract_log.v14.4.2.x86_64-w64-mingw32.tar.gz"
