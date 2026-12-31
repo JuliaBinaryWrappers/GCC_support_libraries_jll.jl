@@ -1,4 +1,4 @@
-version = "11.5.0"
+version = "15.3.2"
 name = "GCC_support_libraries_jll"
 uuid = "465c4c53-7f13-5720-b733-07d6cbd50c3b"
 
@@ -9,4 +9,4 @@ Artifacts = "56f22d72-fd6d-98f1-02f0-08ddc0907c33"
 
 [compat]
 julia = "1.10"
-LazyJLLWrappers = "1.2.7"
+LazyJLLWrappers = "1.2.8"
